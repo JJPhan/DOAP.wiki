@@ -12,7 +12,7 @@ Fakeflix, a Netflix clone, is a video streaming application that allows users to
 ## 3. Display Videos (08/21/2020, 2 Days)
 * Users are able to view displayed video library
 * Users are able watch individual videos 
-* Videos will expand upon hover
+* Videos will preview/play upon hover
 
 ## 4. Genres (08/23/2020, 2 Days)
 * Videos will be sorted/organized by their Genre
