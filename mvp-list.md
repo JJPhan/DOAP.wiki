@@ -13,6 +13,7 @@ Fakeflix, a Netflix clone, is a video streaming application that allows users to
 * Users are able to view displayed video library
 * Users are able watch individual videos 
 * Videos will preview/play upon hover
+* User will be able to view video details (title, description, length, genre)
 
 ## 4. Genres (08/23/2020, 2 Days)
 * Videos will be sorted/organized by their Genre
@@ -22,8 +23,10 @@ Fakeflix, a Netflix clone, is a video streaming application that allows users to
 * Users can search by title, people, or genres 
 
 ## 6. MyList (CRUD) (08/27/2020, 1 Day)
+* Users can view videos in MyList
 * Users can add videos to MyList
-* Users can delete videos to Mylist
+* Users can delete videos to MyList
+
 
 
 ## 7. Production README (8/27/2020, .05 Days)
