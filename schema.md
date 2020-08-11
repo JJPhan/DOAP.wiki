@@ -41,7 +41,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* index on `genre_id
+* index on `genre_id`
 * `genre_id` references `genre`
 * index on `my_list_id
 * `my_list_id` references `my_list`
