@@ -56,5 +56,19 @@
 | `updated_at` | datetime  | not null                       |
 
 * `user_id` references `users`
-* `video_id` references `chirps`
+* `video_id` references `videos`
 * index on `[:video_id, :user_id], unique: true`
+
+## `my_list`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `video_id`   | integer   | not null, indexed, foreign key |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* `user_id` references `users`
+* `video_id` references `videos`
+* index on `[:video_id, :user_id], unique: true`
+
