@@ -12,17 +12,49 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## `genres`
 
 | `column name` | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `genre_type`  | string    | not null, indexed     |
+| `genre_type`  | string    | not null, indexed, unique    |
 | `description` | string    | not null.             |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+
+* index on `genre_type, unique: true`
 
 ## `video`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null, indexed              |
+| `description` | string    | not null                       |
+| `rating`      | integer   |                                |
+| `liked`       | boolean   |                                |
+| `genre_id`    | integer   | not null, indexed, foreign key |
+| `my_list_id`  | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
+* index on `genre_id
+* `genre_id` references `genre`
+* index on `my_list_id
+* `my_list_id` references `my_list`
+
+## `likes`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `video_id`   | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* `user_id` references `users`
+* `video_id` references `chirps`
+* index on `[:video_id, :user_id], unique: true`
