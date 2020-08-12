@@ -31,7 +31,7 @@
 | 'designer'       | string    | indexed                        |
 | 'silhouette      | string    | not null, indexed              |
 | 'nickname'       | string    | indexed                        |
-| 'category        | string    | not null, indexed              |
+| 'category`        | string    | not null, indexed              |
 | `user_id`        | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
