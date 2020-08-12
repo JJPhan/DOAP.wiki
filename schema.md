@@ -31,8 +31,8 @@
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
-* index on `name`, unique: true
-* index on `sku`, unique: true
+* index on `name, unique: true`
+* index on `sku, unique: true`
 * index on ['brand`, `category`, `silhouette`]
 
 
@@ -48,7 +48,7 @@
 | `created_at` | datetime  | not null                        |
 | `updated_at` | datetime  | not null                        |
 
-* index on `user_id`, unique: true
+* index on `user_id`
 * `user_id` references `users`
 * index on `sneaker_id`
 * `sneaker_id` references `sneaker`
@@ -63,6 +63,7 @@
 | `created_at`| datetime  | not null                       |
 | `updated_at`| datetime  | not null                       |
 
-* index on `user_id`, unique: true
+* index on `user_id, unique: true`
 * `user_id` references `users`
 * index on `listing_id`
+* `listing_id` references `listings`
