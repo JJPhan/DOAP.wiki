@@ -59,7 +59,7 @@
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
 | `user_id`   | integer   | not null, foreign key, indexed, unique |
-| `listing_id | integer   | foreign key, indexed           |
+| `listing_id` | integer   | foreign key, indexed           |
 | `created_at`| datetime  | not null                       |
 | `updated_at`| datetime  | not null                       |
 
