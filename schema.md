@@ -33,7 +33,7 @@
 
 * index on `name, unique: true`
 * index on `sku, unique: true`
-* index on ['brand`, `category`, `silhouette`]
+* index on [`brand`, `category`, `silhouette`]
 
 
 
