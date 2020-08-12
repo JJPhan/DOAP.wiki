@@ -1,7 +1,7 @@
 Welcome to the FakeFlix wiki!
 
 
-# FakeFlix Design Documents
+# DOAP Design Documents
 
 * [MVP List](https://github.com/JJPhan/fakeflix/wiki/mvp-list)
 * [Schema](https://github.com/JJPhan/fakeflix/wiki/schema)
