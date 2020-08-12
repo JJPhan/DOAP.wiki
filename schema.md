@@ -20,21 +20,21 @@
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
-| 'name'           | string    | not null, indexed              |
+| 'name'           | string    | not null, indexed, unique      |
 | 'description'    | text      | not null                       |
-| 'release_date'   | date      | not null, indexed              |
-| 'sku'            | string    | not null, indexed              |
+| 'release_date'   | date      | not null                       |
+| 'sku'            | string    | not null, indexed, unique      |
 | 'brand'          | string    | not null, indexed              |
-| 'upper_material' | string    | not null, indexed              |
-| 'main_color'     | string    | not null, indexed              |
-| 'colorway'       | string    | not null, indexed              |
-| 'designer'       | string    | indexed                        |
+| 'colorway'       | string    | not null                       |
 | 'silhouette      | string    | not null, indexed              |
-| 'nickname'       | string    | indexed                        |
 | 'category        | string    | not null, indexed              |
-| `user_id`        | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
+
+* index on `name`, unique: true
+* index on `sku`, unique: true
+* index on ['brand', `category`, `silhouette`]
+
 
 
 ## `listings`
@@ -48,11 +48,21 @@
 | `created_at` | datetime  | not null                        |
 | `updated_at` | datetime  | not null                        |
 
+* index on `user_id`, unique: true
+* `user_id` references `users`
+* index on `sneaker_id`
+* `sneaker_id` references `sneaker`
+
+
 ## `shopping_cart`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
-| `user_id`   | integer   | not null, foreign key, indexed |
+| `user_id`   | integer   | not null, foreign key, indexed, unique |
 | `listing_id | integer   | foreign key, indexed           |
 | `created_at`| datetime  | not null                       |
 | `updated_at`| datetime  | not null                       |
+
+* index on `user_id`, unique: true
+* `user_id` references `users`
+* index on `listing_id`, i
