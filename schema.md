@@ -16,59 +16,43 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `genres`
+## `sneakers`
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| 'name'           | string    | not null, indexed              |
+| 'description'    | text      | not null                       |
+| 'release_date'   | date      | not null, indexed              |
+| 'sku'            | string    | not null, indexed              |
+| 'brand'          | string    | not null, indexed              |
+| 'upper_material' | string    | not null, indexed              |
+| 'main_color'     | string    | not null, indexed              |
+| 'colorway'       | string    | not null, indexed              |
+| 'designer'       | string    | indexed                        |
+| 'silhouette      | string    | not null, indexed              |
+| 'nickname'       | string    | indexed                        |
+| 'category        | string    | not null, indexed              |
+| `user_id`        | integer   | not null, indexed, foreign key |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
 
-| `column name` | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `genre_type`  | string    | not null, indexed, unique    |
-| `description` | string    | not null.             |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
 
-* index on `genre_type, unique: true`
+## `listings`
+| column name  | data type | details                         |
+|--------------|-----------|---------------------------------|
+| `id`         | integer   | not null, primary key           |
+| `user_id`    | integer   | not null, foreign key,  indexed |
+| `sneaker_id` | integer   | not null, foreign key,  indexed |
+| `size`       | float     | not null                        |
+| `price`      | integer   | not null                        |
+| `created_at` | datetime  | not null                        |
+| `updated_at` | datetime  | not null                        |
 
-## `video`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `title`       | string    | not null, indexed              |
-| `description` | string    | not null                       |
-| `rating`      | integer   |                                |
-| `liked`       | boolean   |                                |
-| `genre_id`    | integer   | not null, indexed, foreign key |
-| `my_list_id`  | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-* index on `genre_id`
-* `genre_id` references `genre`
-* index on `my_list_id
-* `my_list_id` references `my_list`
-
-## `likes`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `likers_id`  | integer   | not null, indexed, foreign key |
-| `video_id`   | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-* `likers_id` references `users`
-* `video_id` references `videos`
-* index on `[:video_id, :user_id], unique: true`
-
-## `my_list`
-| column name        | data type | details                        |
-|--------------      |-----------|--------------------------------|
-| `id`               | integer   | not null, primary key          |
-| `video_id`         | integer   | not null, indexed, foreign key |
-| `list_owner_id`    | integer   | not null, indexed, foreign key |
-| `created_at`       | datetime  | not null                       |
-| `updated_at`       | datetime  | not null                       |
-
-* `list_owner_id` references `users`
-* `video_id` references `videos`
-* index on `[:video_id, :user_id], unique: true`
-
+## `shopping_cart`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `user_id`   | integer   | not null, foreign key, indexed |
+| `listing_id | integer   | foreign key, indexed           |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
