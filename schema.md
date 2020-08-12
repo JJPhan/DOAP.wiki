@@ -20,18 +20,18 @@
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
-| 'name'           | string    | not null, indexed              |
-| 'description'    | text      | not null                       |
-| 'release_date'   | date      | not null, indexed              |
-| 'sku'            | string    | not null, indexed              |
-| 'brand'          | string    | not null, indexed              |
-| 'upper_material' | string    | not null, indexed              |
-| 'main_color'     | string    | not null, indexed              |
-| 'colorway'       | string    | not null, indexed              |
-| 'designer'       | string    | indexed                        |
-| 'silhouette      | string    | not null, indexed              |
-| 'nickname'       | string    | indexed                        |
-| 'category`        | string    | not null, indexed              |
+| `name`           | string    | not null, indexed              |
+| `description`    | text      | not null                       |
+| `release_date`   | date      | not null, indexed              |
+| `sku`            | string    | not null, indexed              |
+| `brand`          | string    | not null, indexed              |
+| `upper_material` | string    | not null, indexed              |
+| `main_color`     | string    | not null, indexed              |
+| `colorway`       | string    | not null, indexed              |
+| `designer`       | string    | indexed                        |
+| `silhouette`      | string    | not null, indexed              |
+| `nickname`       | string    | indexed                        |
+| `category`        | string    | not null, indexed              |
 | `user_id`        | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
