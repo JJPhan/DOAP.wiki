@@ -6,7 +6,8 @@ My component are organized as follows:
    * `App`
       * `NavBar`
       * (main component will be rendered here)
-      * `Foot`
+      * `Footer`
+****
 The following routes defined in `App`, will be render components between `NavBar` and `Footer`.
 
 * `/`
