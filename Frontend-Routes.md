@@ -1,3 +1,5 @@
+# Frontend Routes
+
 My component are organized as follows:
 
 * `Root`
@@ -9,4 +11,18 @@ The following routes defined in `App`, will be render components between `NavBar
 
 * `/`
    * `Splash`
-* `login`
+* `/login`
+   * `LoginFormComponent`
+* `/register`
+   * `RegisterFormComponent`
+* `/sneakers`
+   * `SneakerIndexComponent`
+     * `SneakerIndexItemComponent`
+* `/sneakers/:sneakerId`
+   * `SneakerComponent`
+   * `ListingIndexComponent`
+     * `ListingIndexItemComponent`
+* `/cart/
+   * `CartComponent`
+      * `CartItemComponent`
+
