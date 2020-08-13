@@ -1,0 +1,12 @@
+My component are organized as follows:
+
+* `Root`
+   * `App`
+      * `NavBar`
+      * (main component will be rendered here)
+      * `Foot`
+The following routes defined in `App`, will be render components between `NavBar` and `Footer`.
+
+* `/`
+   * `Splash`
+* `login`
