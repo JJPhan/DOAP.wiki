@@ -22,7 +22,7 @@ The following routes defined in `App`, will be render components between `NavBar
    * `SneakerComponent`
    * `ListingIndexComponent`
      * `ListingIndexItemComponent`
-* `/cart/
+* `/cart/`
    * `CartComponent`
       * `CartItemComponent`
 
