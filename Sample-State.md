@@ -1,96 +1,74 @@
 ```
-{
+{ 
     entities: {
         users: {
             1: {
                 id: 151,
-                username: "Samuel Oak",
-                likers_id: 1511,
-                list_owner_id: 15111
+                email: "GaryOak@OakLabs.com"
             },
-
             2: {
                 id: 251,
-                username: "Gary Oak",
-                likers_id: 2511,
-                list_owner_id: 25111      
-            },
-
-            3: {
-                id: 363,
-                username: "Deliah Oak",
-                likers_id: 3633,
-                list_owner_id: 36333
+                email: "AshKetchum@OakLabs.com"
             }
         },
-
-        genres: {
-
+        sneakers: {
             1: {
-                id: 25,
-                genre_id: 252,
-                genre_type: "2 spooky",
-                description: "scary movies but spookier"
+                id: 93,
+                name: "Jordan 1",
+                description: "The first Air Jordan model",
+                release_date: 01/01/01,
+                sku: "30994-49DY",
+                brand: "Jordan Brand",
+                colorway: "Clay Greens",
+                silhouette: "High Top",
+                category: "Basketball",
             },
-
-            2: {
-                id: 27,
-                genre_id: 272,
-                genre_type: "actiony",
-                description: "movies with lotta action"
+            1: {
+                id: 94,
+                name: "Jordan 3",
+                description: "The third Air Jordan model",
+                release_date: 01/01 /01,
+                sku: "30994-495Y",
+                brand: "Jordan Brand",
+                colorway: "True Blues",
+                silhouette: "Mid Top",
+                category: "Basketball",
             }
         },
-
-        video: {
-
-            32: {
-                id: 3910,
-                title: "Johto Journeys",
-                description: "Ash travels to Johto and does the same thing",
-                rating: 4,
-                genre_id: 92,
-                video_id: 22
-            }
-
-            33: {
-                id: 311,
-                title: "Advance Challenge",
-                description: "Ash does the same thing again but in Hoenn",
-                rating: 2,
-                genre_id: 93,
-                video_id: 23
-            }
-        }
-
-        my_list: {
+        listings: {
             1: {
-                id: 99,
-                video_id: [3910, 311],
-                list_owner_id: 151
+                id: 14,
+                sneakerId: 24,
+                userId: 15,
+                size: 9,
+                price: 250
             },
-
+            5: {
+                id: 15,
+                sneakerId: 25,
+                userId: 35,
+                size: 9,
+                price: 250
+            }
+        },
+        shoppingCart: {
+            1: {
+                userId: 25,
+                listingId: 21
+            },
             2: {
-                id: 31,
-                video_id: [311, 3910],
-                list_owner_id: 363
+                userId: 15,
+                listingId: 200
             }
         }
-
+ 
     }
-    
-
-
-
-    errors: {
-        login: ["Incorrect username/password combination"]
-    },
-
-    session: { 
-        currentUserId: 25 
-    },
-
+    session: { currentUserId: 23 },
     ui: {
         loading: true / false
+    },
+    errors: {
+        login: ["Incorrect username/password combination. Please try again."]
     }
 }
 ```
