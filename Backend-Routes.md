@@ -32,7 +32,7 @@
 * `GET /api/cart/:user_id` - return all listings in user's shopping cart
 * `POST /api/cart/:user_id/:listing_id` - adds listing to user's shopping cart
 * `PATCH /api/cart/:user_id/:listing_id` - updates listing (as in quantity) in user's shopping cart
-* `DELETE /api/user/:id/cart/:listing_id` - deletes specified listing from shopping cart 
+* `DELETE /api/cart/:user_id/:listing_id` - deletes specified listing from shopping cart 
 
 
 
