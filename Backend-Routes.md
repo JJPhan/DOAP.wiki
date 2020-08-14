@@ -25,12 +25,13 @@
 * `POST /api/listing/user/:user_id/` - creates a new listing for new sneaker
 * `GET /api/listing/user/:user_id/:listing_id` - returns a specific listing underneath a specific user 
 * `PATCH /api/listings/user/:user_id/:listing_id` - updates specific listing underneath a specific user
-* `DELETE /api/listings/:user_id/:listing_id` - delete specific listing underneath a specific user
+* `DELETE /api/listings/user/:user_id/:listing_id` - delete specific listing underneath a specific user
 
 
 `shopping_cart`
-* `GET /api/user/:id/cart` - return all listings in user's shopping cart
-* `POST /api/user/:id/cart` - adds listing to user's shopping cart
+* `GET /api/cart/:user_id` - return all listings in user's shopping cart
+* `POST /api/cart/:user_id/:listing_id` - adds listing to user's shopping cart
+* `PATCH /api/cart/:user_id/:listing_id` - updates listing (as in quantity) in user's shopping cart
 * `DELETE /api/user/:id/cart/:listing_id` - deletes specified listing from shopping cart 
 
 
