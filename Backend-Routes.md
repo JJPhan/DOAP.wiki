@@ -24,7 +24,7 @@
 * `GET /api/listing/user/:user_id` - return all listing under a specific user
 * `POST /api/listing/user/:user_id/` - creates a new listing for new sneaker
 * `GET /api/listing/user/:user_id/:listing_id` - returns a specific listing underneath a specific user 
-* `PATCH /api/listings/:user_id/:listing_id` - updates specific listing underneath a specific user
+* `PATCH /api/listings/user/:user_id/:listing_id` - updates specific listing underneath a specific user
 * `DELETE /api/listings/:user_id/:listing_id` - delete specific listing underneath a specific user
 
 
