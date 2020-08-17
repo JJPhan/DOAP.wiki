@@ -1,4 +1,4 @@
-Welcome to the FakeFlix wiki!
+Welcome to the DOAP wiki!
 
 
 # DOAP Design Documents
