@@ -3,7 +3,7 @@ Welcome to the DOAP wiki!
 
 # DOAP Design Documents
 
-[DOAP LIVE](https://jphan-doap.herokuapp.com/#/login)
+[DOAP LIVE](https://jphan-doap.herokuapp.com/#/)
 * [MVP List](https://github.com/JJPhan/fakeflix/wiki/mvp-list)
 * [Schema](https://github.com/JJPhan/fakeflix/wiki/schema)
 * [Sample State](https://github.com/JJPhan/fakeflix/wiki/Sample-State)
