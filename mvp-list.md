@@ -10,18 +10,18 @@ DOAP, it rhymes with goat and soap, a GOAT clone, is a third party/second hand s
 * User can't use certain features without logging in (adding/removing/updating items from their shopping cart & their listings) 
 
 
-## 3. Individual Sneaker Page / Listings - CRUD (08/21/2020, 2 Days)
+## 3. Individual Sneaker Page & Listings (08/21/2020, 2 Days)
 * Users are able to view individual sneaker pages
    * Sneaker page will contain basic information (ex. image, name, description, release date, etc)  
 * Sneaker page will have a button that triggers a listing pop-up window 
    * Listing will display available sizes and price at the respective size
 * Users will be able to add product to cart via listing
 
-* CRUD
-   * Create: Logged nn users can post a new listing from Sneaker's page
-   * Read: Available sneakers can be viewed by size via listing page
-   * Update: Logged in users can edit/update details to their listings
-   * Delete: Logged in users can remove their own posted listings
+* CRUD - *** DELETE
+   * Create: Logged in users can post a new listing from Sneaker's page - *** DELETE
+   * Read: Available sneakers can be viewed by size via listing page 
+   * Update: Logged in users can edit/update details to their listings - *** DELETE
+   * Delete: Logged in users can remove their own posted listings - *** DELETE
 
 ## 4. Featured Products/Genres (08/23/2020, 2 Days)
 * The front page will have scrollable navigation bar
