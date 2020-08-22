@@ -39,15 +39,11 @@
 | column name  | data type | details                         |
 |--------------|-----------|---------------------------------|
 | `id`         | integer   | not null, primary key           |
-| `user_id`    | integer   | not null, foreign key,  indexed |
 | `sneaker_id` | integer   | not null, foreign key,  indexed |
 | `size`       | float     | not null                        |
 | `price`      | integer   | not null                        |
 | `created_at` | datetime  | not null                        |
 | `updated_at` | datetime  | not null                        |
-
-* index on `user_id`
-* `user_id` references `users`
 * index on `sneaker_id`
 * `sneaker_id` references `sneaker`
 
