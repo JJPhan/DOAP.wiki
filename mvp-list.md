@@ -17,12 +17,6 @@ DOAP, it rhymes with goat and soap, a GOAT clone, is a third party/second hand s
    * Listing will display available sizes and price at the respective size
 * Users will be able to add product to cart via listing
 
-* CRUD - *** DELETE
-   * Create: Logged in users can post a new listing from Sneaker's page - *** DELETE
-   * Read: Available sneakers can be viewed by size via listing page 
-   * Update: Logged in users can edit/update details to their listings - *** DELETE
-   * Delete: Logged in users can remove their own posted listings - *** DELETE
-
 ## 4. Featured Products/Genres (08/23/2020, 2 Days)
 * The front page will have scrollable navigation bar
    * navigation bar example: 
