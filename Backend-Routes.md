@@ -20,7 +20,7 @@
 `listings`
 
 * `GET /api/sneaker/:sneaker_id/listings` - returns all listings for a sneaker (index)
-* `GET /api/listing/:id` - returns specific listing (show)
+* `GET /api/listings/:id` - returns specific listing (show)
 
 `shopping_cart`
 * `GET /api/cart/:id` - return all listings in user's shopping cart
