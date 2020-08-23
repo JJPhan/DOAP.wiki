@@ -18,7 +18,7 @@
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
-| `name`           | string    | not null, indexed, unique      |
+| `name`           | string    | not null, indexed              |
 | `description`    | text      | not null                       |
 | `release_date`   | date      | not null                       |
 | `sku`            | string    | not null, indexed, unique      |
@@ -29,7 +29,6 @@
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
-* index on `name, unique: true`
 * index on `sku, unique: true`
 * index on [`brand`, `category`, `silhouette`]
 
